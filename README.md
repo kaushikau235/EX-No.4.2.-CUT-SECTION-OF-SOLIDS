@@ -11,37 +11,21 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
-
+1. Open Autodesk 360 and select a new file and then select the icon.
+2. Take the front view and select the unit in m, Kg.
+3. Draw a vertical line of length 1.501 from origin (0,0) and a horizontal line of length 1.366 from origin (0,0).
+4. Draw a vertical edge upward at the outer tip measuring 0.148.
+5. Connect the upper base edge back toward the centerline leaving a stem radius offset of 0.123, then draw the vertical stem wall upward to a height of 1.501 from the bottom.
+6. Draw a circle at the distance of 0.721 and 3.520 on the right of the graph in R2.113 and R2.261 and connect the edges.
+7. Select finish sketch and select revolve option and set the angle to 360 deg, new body and click ok.
+8. After finishing the sketch, switch to drawing mode to plot the sketch in ISO standard.
+9. The finished model will be like this:
+    
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/3700e029-1a26-451b-9000-d59207a0c7e4" />
+
+## SKETCH:
+<img width="1234" height="864" alt="image_69ad75eb" src="https://github.com/user-attachments/assets/0549c15c-2e2e-4ac4-998a-7499ffd2c931" />
 
 
 ## RESULT:
